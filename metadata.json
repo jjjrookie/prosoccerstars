@@ -1,0 +1,6 @@
+{
+  "name": "Soccer Strike 3D",
+  "description": "Vibrant 3D offline local multiplayer tabletop soccer game with deterministic physics, multiple stadiums, team customization, and tactical formations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
